@@ -1,6 +1,6 @@
 $file = "dist-electron/TMPOS Setup 2.11.1.exe"
 $url = "https://uploads.github.com/repos/tmpos/tmpos-desktop/releases/351580731/assets?name=TMPOS-Setup-2.11.1.exe"
-$token = "$env:GH_TOKEN"
+$token = $env:GH_TOKEN
 
 $headers = @{ Authorization = "token $token" }
 
